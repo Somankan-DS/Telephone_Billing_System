@@ -50,7 +50,7 @@ A carrier-grade, full-stack telecommunication billing and subscriber management 
 | **Backend API** | Node.js, TypeScript, Express.js (RESTful Architecture) |
 | **Database & ORM** | SQLite in Write-Ahead Logging (WAL) Mode, Prisma ORM (11 Relational Tables) |
 | **Testing** | Jest (232 Automated Unit, Integration & E2E Tests Passing) |
-| **Deployment** | Railway PaaS (`https://telebill-web-production.up.railway.app`) |
+| **Deployment** | Vercel Serverless (`https://telebill-pro.vercel.app`) — Free Forever, Auto-Deploys from GitHub |
 
 ---
 
