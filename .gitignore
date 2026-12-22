@@ -5,6 +5,7 @@ storage/
 .agents/
 .env
 *.db
+!prisma/seed.db
 *.db-shm
 *.db-wal
 *.log
