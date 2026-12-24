@@ -2,6 +2,10 @@
 
 A carrier-grade, full-stack telecommunication billing and subscriber management platform built with Node.js, TypeScript, Express, Prisma ORM, and SQLite (WAL Mode).
 
+> ### 🌐 Live Website (Open Anytime — Mobile & PC)
+> **[https://telebill-pro.vercel.app](https://telebill-pro.vercel.app)**  
+> *(Hosted permanently for free on Vercel. No local server required.)*
+
 ---
 
 ## 📌 Project Overview
@@ -84,7 +88,8 @@ npm run db:seed
 ```bash
 npm run dev
 ```
-Open [http://localhost:5000](http://localhost:5000) in your web browser.
+Open [http://localhost:5000](http://localhost:5000) in your web browser *(only works locally on your PC while `npm run dev` is running)*.  
+For the **permanent public live link**, open **[https://telebill-pro.vercel.app](https://telebill-pro.vercel.app)**.
 
 ---
 
